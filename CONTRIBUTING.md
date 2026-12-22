@@ -1,4 +1,8 @@
 # Contributing to hktrafficcollisions
+
+> [!IMPORTANT]
+> This project is retired and no longer accepts contributions. The database has moved to <https://streetresethk.org/collision-database/?lang=en>. The guidelines below are kept for reference.
+
 We love your input! We want to make contributing to this project as easy and transparent as possible, whether it's:
 
 - Reporting a bug

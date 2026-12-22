@@ -1,6 +1,6 @@
 Type: Package
 Package: hktrafficcollisions
-Title: HK Traffic Collisions
+Title: HK Traffic Collisions (Retired)
 Version: 0.1.0
 Author: 
       c(person(given = "Avision",
@@ -19,7 +19,9 @@ Author:
            role = "aut"))
 Maintainer: Avision Ho <a_vision@hotmail.co.uk>
 Description: Creates a Shiny Dashboard using traffic collisions
-    data from Hong Kong.
+    data from Hong Kong. This version is retired and no longer updated. It
+    has been replaced by the website at <https://streetresethk.org/collision-database/>.
+URL: https://streetresethk.org/collision-database/
 License: MIT + file LICENSE
 Imports: 
     renv,
